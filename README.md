@@ -1,32 +1,39 @@
 # Jeffrey Flaker
 
-Senior IT Support Engineer in Fayetteville, Arkansas. I have worked in IT since 1990, most recently as PC Technician I at Washington Regional Medical System (September 2025 to May 2026).
+**Senior IT Support Engineer: endpoint and Microsoft 365, with an IBM i / RPG background.**
+
+I support desktops, laptops, and the people who use them, and I automate the repetitive parts with PowerShell. I have worked in IT since 1990, and my earlier work was RPG programming on IBM i. I live in the Fayetteville, Arkansas area.
 
 ## Skills
 
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat)
-![SCCM](https://img.shields.io/badge/SCCM-0078D4?style=flat)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=flat)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=flat)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat)
-![IBM i / RPG](https://img.shields.io/badge/IBM_i_%2F_RPG-0F62FE?style=flat)
+- Desktop and endpoint support
+- SCCM / Configuration Manager
+- Active Directory
+- Microsoft 365
+- ServiceNow
+- PowerShell
+- IBM i / RPG
 
-Desktop and endpoint support, SCCM, Active Directory, Microsoft 365, ServiceNow, and PowerShell automation. Deep background in IBM i and RPG.
+## What's in WorkStuff
 
-## Featured project
+[WorkStuff](https://github.com/jflaker/WorkStuff-clean) is my main portfolio repository.
 
-**[WorkStuff](https://github.com/jflaker/WorkStuff-clean)** is a Windows helpdesk toolkit: PowerShell scripts for desktop and endpoint support, a lobby display, and an offline Secret Santa page.
+- [ActiveDirectory](https://github.com/jflaker/WorkStuff-clean/tree/main/ActiveDirectory): last-logon and stale-object reports, locked and disabled accounts, password reset and unlock
+- [Endpoint](https://github.com/jflaker/WorkStuff-clean/tree/main/Endpoint): event-log triage, startup troubleshooting, Windows Update and winget, computer naming
+- [Utilities](https://github.com/jflaker/WorkStuff-clean/tree/main/Utilities): drive mapping, file sorting, and small helper and builder tools
+- [ServiceNow](https://github.com/jflaker/WorkStuff-clean/tree/main/ServiceNow): service desk runbooks, ticket templates, and ticket-writing standards
+- [Linux](https://github.com/jflaker/WorkStuff-clean/tree/main/Linux): offline password clear with `chntpw`, a crontab builder page, and a systemd timer builder
+- [M365](https://github.com/jflaker/WorkStuff-clean/tree/main/M365): read-only Microsoft 365 reports through Graph and Exchange Online PowerShell
+- [SCCM](https://github.com/jflaker/WorkStuff-clean/tree/main/SCCM): Configuration Manager reports and client health scripts
+- [IBMi](https://github.com/jflaker/WorkStuff-clean/tree/main/IBMi): RPGLE, CL, and SQL samples
+- [SecretSantaWeb](https://github.com/jflaker/WorkStuff-clean/tree/main/SecretSantaWeb): a Secret Santa draw in one HTML file
+- [DisplayBoard](https://github.com/jflaker/WorkStuff-clean/tree/main/DisplayBoard): a lobby slideshow that mirrors a file share
 
-- **Active Directory** — last-logon and stale-object workbooks, locked and disabled accounts, password reset and unlock, and reboot of computers that have been up a long time with nobody signed in
-- **Endpoint triage and patching** — event-log reports, startup troubleshooting, Windows Update, and winget upgrades
-- **Drive mapping** — persistent drive letters from a local CSV
-- **Lobby display board** — a scheduled task mirrors a file share, and Chrome in kiosk mode shows the pictures
-- **Secret Santa** — one HTML file; the draw stays in the browser and nothing is uploaded
+Everything in the repository is sanitized. It contains no employer data: names, servers, and accounts are placeholders. Several folders (M365, SCCM, IBMi) are illustrative and say in their READMEs that they have not been run against a live system.
 
 ## Open to opportunities
 
-Open to on-site or hybrid roles in Northwest Arkansas, and to fully remote IT support and engineering roles. Not relocating.
+On-site or hybrid roles in Northwest Arkansas, or fully remote IT support and engineering roles.
 
 <!--
 LINKEDIN PLACEHOLDER: replace YOUR-LINKEDIN-URL, then remove this comment so the link is visible.
